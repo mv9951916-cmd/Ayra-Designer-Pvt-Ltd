@@ -1,0 +1,2239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#22040a" />
+  <title>AAYRA Designer Pvt Ltd | Royal Rajputi Poshak &amp; Textiles</title>
+  <meta name="description" content="AAYRA Designer Pvt Ltd (Ayra Designer Pvt Ltd) — Royal Rajputi Poshak, pure odhani, gota-patti, bandhej, and bridal ensembles crafted in Surat and supplied across Rajasthan." />
+  <meta name="keywords" content="AAYRA Designer Pvt Ltd, Ayra Designer Pvt Ltd, Rajputi Poshak, Bridal Poshak, Gota Patti, Bandhej, Surat Textiles, Rajasthan Poshak" />
+  <meta property="og:title" content="AAYRA Designer Pvt Ltd | Royal Rajputi Poshak &amp; Textiles" />
+  <meta property="og:description" content="Fabrics, Fashion, Tradition, and You — Royal Rajputi Poshak &amp; Textiles collection." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "AAYRA Designer Pvt Ltd",
+    "alternateName": "Ayra Designer Pvt Ltd",
+    "description": "Royal Rajputi Poshak and ethnic textiles crafted in Surat and supplied across Rajasthan."
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2322040a' stroke='%23e0b338' stroke-width='3'/%3E%3Ctext x='32' y='42' text-anchor='middle' fill='%23fbe08b' font-family='Georgia,serif' font-size='34' font-weight='bold'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --maroon-dark: #22040a;
+      --maroon: #480917;
+      --rani-pink: #c9185b;
+      --saffron: #f06d1a;
+      --peacock: #0c7c7b;
+      --gold: #e0b338;
+      --gold-light: #fbe08b;
+      --text-light: #fff8eb;
+      --card-bg: #2f0610;
+    }
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: rgba(251, 224, 139, 0.22);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      background-color: var(--maroon-dark);
+      color: var(--text-light);
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    .rangila-band {
+      height: 5px;
+      width: 100%;
+      background: linear-gradient(90deg, var(--saffron), var(--rani-pink), var(--gold-light), var(--peacock), var(--saffron));
+    }
+
+    @keyframes liveKenBurns {
+      0% { transform: scale(1) translate3d(0, 0, 0); }
+      50% { transform: scale(1.03) translate3d(-0.4%, -0.4%, 0); }
+      100% { transform: scale(1) translate3d(0, 0, 0); }
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(34, 4, 10, 0.97);
+      border-bottom: 1px solid rgba(224, 179, 56, 0.45);
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.45);
+      padding-top: env(safe-area-inset-top, 0px);
+    }
+
+    @supports (backdrop-filter: blur(10px)) {
+      header {
+        background: rgba(34, 4, 10, 0.92);
+        backdrop-filter: blur(10px);
+      }
+    }
+
+    .header-inner {
+      padding: 10px 4.5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 2px solid var(--gold-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cinzel', serif;
+      font-weight: 800;
+      color: var(--gold-light);
+      font-size: 10.5px;
+      background: radial-gradient(circle at 30% 30%, var(--rani-pink), var(--maroon-dark));
+      box-shadow: 0 0 12px rgba(201, 24, 91, 0.4);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 0.98rem;
+      letter-spacing: 1px;
+      color: var(--gold-light);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-text span {
+      font-size: 0.64rem;
+      letter-spacing: 1.1px;
+      color: #f4d9a6;
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    nav.desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    nav.desktop-nav a {
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.8px;
+      transition: color 0.2s;
+    }
+
+    nav.desktop-nav a:hover {
+      color: var(--gold-light);
+    }
+
+    .saved-pill-btn {
+      background: linear-gradient(135deg, rgba(201, 24, 91, 0.35), rgba(240, 109, 26, 0.3));
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      min-height: 38px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .saved-pill-btn:hover {
+      background: var(--gold);
+      color: #22040a;
+    }
+
+    .menu-toggle-btn {
+      background: linear-gradient(135deg, rgba(224, 179, 56, 0.22), rgba(201, 24, 91, 0.22));
+      border: 1px solid var(--gold-light);
+      color: var(--gold-light);
+      min-height: 40px;
+      padding: 8px 13px;
+      border-radius: 6px;
+      font-family: 'Cinzel', serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: background-color 0.2s, color 0.2s;
+      white-space: nowrap;
+    }
+
+    .menu-toggle-btn:hover {
+      background: var(--gold-light);
+      color: #22040a;
+    }
+
+    .drawer-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 1, 3, 0.78);
+      z-index: 1800;
+    }
+
+    .drawer-backdrop.open {
+      display: block;
+    }
+
+    .side-menu {
+      position: fixed;
+      top: 0;
+      right: 0;
+      transform: translate3d(100%, 0, 0);
+      width: 350px;
+      max-width: 92vw;
+      height: 100dvh;
+      background: linear-gradient(180deg, #3b0817 0%, #24040c 55%, #160207 100%);
+      border-left: 2px solid var(--gold-light);
+      z-index: 1900;
+      padding: 20px 18px calc(20px + env(safe-area-inset-bottom, 0px));
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      will-change: transform;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: -12px 0 36px rgba(0, 0, 0, 0.8);
+    }
+
+    .side-menu.open {
+      transform: translate3d(0, 0, 0);
+    }
+
+    .side-menu-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(251, 224, 139, 0.35);
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+    }
+
+    .side-menu-header h3 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold-light);
+      font-size: 0.96rem;
+      letter-spacing: 1px;
+    }
+
+    .close-menu-btn {
+      background: var(--gold-light);
+      color: #22040a;
+      border: none;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .owner-badge-box {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(224, 179, 56, 0.45);
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      font-size: 0.78rem;
+      color: #fbe08b;
+    }
+
+    .menu-group-label {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      color: #f3b869;
+      margin: 12px 0 7px;
+      font-weight: 600;
+    }
+
+    .side-links {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .side-links a,
+    .side-action-item {
+      color: var(--text-light);
+      text-decoration: none;
+      font-size: 0.85rem;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(224, 179, 56, 0.25);
+      background: rgba(255, 255, 255, 0.04);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      text-align: left;
+      transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+    }
+
+    .side-links a:hover,
+    .side-action-item:hover {
+      border-color: var(--gold-light);
+      color: var(--gold-light);
+      background: rgba(201, 24, 91, 0.2);
+    }
+
+    .side-menu-footer {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(251, 224, 139, 0.25);
+    }
+
+    .hero {
+      min-height: 90vh;
+      padding: 96px 5% 48px;
+      display: grid;
+      grid-template-columns: 1.02fr 0.98fr;
+      gap: 30px;
+      align-items: center;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(201, 24, 91, 0.32) 0%, transparent 45%),
+        radial-gradient(circle at 15% 85%, rgba(12, 124, 123, 0.22) 0%, transparent 45%),
+        radial-gradient(circle at top right, #680d22 0%, var(--maroon-dark) 72%);
+      border-bottom: 1px solid rgba(224, 179, 56, 0.3);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border: 1px solid var(--gold-light);
+      border-radius: 20px;
+      font-size: 0.76rem;
+      color: var(--gold-light);
+      letter-spacing: 0.8px;
+      margin-bottom: 14px;
+      background: linear-gradient(90deg, rgba(201, 24, 91, 0.28), rgba(240, 109, 26, 0.24));
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #4ade80;
+      box-shadow: 0 0 8px #4ade80;
+    }
+
+    .hero h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 2.55rem;
+      line-height: 1.18;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .hero h2 span {
+      background: linear-gradient(90deg, var(--gold-light), #ffae52, var(--gold-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.48rem;
+      font-style: italic;
+      color: var(--gold-light);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 0.92rem;
+      line-height: 1.7;
+      color: #f5e2c4;
+      margin-bottom: 18px;
+      max-width: 570px;
+    }
+
+    .textile-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .highlight-chip {
+      font-size: 0.74rem;
+      padding: 6px 11px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(224, 179, 56, 0.4);
+      color: #ffe8b8;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--saffron));
+      color: #22040a;
+      min-height: 44px;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+      transition: transform 0.18s, box-shadow 0.18s;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      touch-action: manipulation;
+    }
+
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    .btn-secondary {
+      background: rgba(201, 24, 91, 0.16);
+      color: var(--gold-light);
+      border: 1px solid var(--gold);
+      min-height: 44px;
+      padding: 10px 15px;
+      border-radius: 8px;
+      font-weight: 500;
+      font-size: 0.82rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      touch-action: manipulation;
+    }
+
+    .btn-secondary:active {
+      background: rgba(201, 24, 91, 0.34);
+    }
+
+    .hero-showcase {
+      background: linear-gradient(160deg, #3b0816, #26040c);
+      border: 2px solid var(--gold);
+      border-radius: 14px;
+      padding: 12px;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.65);
+    }
+
+    .hero-img-frame {
+      position: relative;
+      width: 100%;
+      height: 500px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: radial-gradient(circle at center, #3b0918 0%, #160206 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      touch-action: pan-y;
+    }
+
+    .hero-img-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      will-change: transform;
+      animation: liveKenBurns 8s ease-in-out infinite;
+    }
+
+    .live-pill {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(24, 4, 8, 0.9);
+      border: 1px solid var(--gold-light);
+      color: var(--gold-light);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      padding: 4px 10px;
+      border-radius: 20px;
+      z-index: 2;
+    }
+
+    .hero-caption {
+      margin-top: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 4px 4px 6px;
+      gap: 10px;
+    }
+
+    .hero-caption h4 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold-light);
+      font-size: 0.94rem;
+    }
+
+    .hero-caption span {
+      font-size: 0.76rem;
+      color: #f3d7a4;
+    }
+
+    .slider-controls {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .slider-controls button {
+      background: rgba(224, 179, 56, 0.2);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      min-width: 42px;
+      height: 42px;
+      padding: 0 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      touch-action: manipulation;
+    }
+
+    .slider-controls button:hover {
+      background: var(--gold-light);
+      color: #22040a;
+    }
+
+    .live-strip {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 7px;
+      margin-top: 6px;
+    }
+
+    .live-thumb {
+      height: 60px;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1.5px solid rgba(224, 179, 56, 0.35);
+      cursor: pointer;
+      opacity: 0.68;
+      transition: opacity 0.2s, border-color 0.2s;
+      background: #180207;
+    }
+
+    .live-thumb.active,
+    .live-thumb:hover {
+      opacity: 1;
+      border-color: var(--gold-light);
+    }
+
+    .live-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .gallery-section {
+      padding: 64px 5%;
+      background:
+        radial-gradient(circle at 10% 20%, rgba(240, 109, 26, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 90% 70%, rgba(12, 124, 123, 0.14) 0%, transparent 40%);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .section-header p {
+      color: var(--gold-light);
+      letter-spacing: 2px;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .section-header h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.9rem;
+      color: #fff;
+    }
+
+    .owner-studio {
+      max-width: 980px;
+      margin: 0 auto 28px;
+      background: linear-gradient(155deg, #3c0817, #24040c);
+      border: 1.5px solid var(--gold-light);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5);
+    }
+
+    .owner-studio-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-bottom: 1px solid rgba(251, 224, 139, 0.25);
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+
+    .owner-studio-top h4 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold-light);
+      font-size: 0.96rem;
+    }
+
+    .owner-lock-status {
+      font-size: 0.75rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(224, 179, 56, 0.45);
+      color: #fbe08b;
+    }
+
+    .studio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+      align-items: center;
+    }
+
+    /* 16px font-size prevents automatic zoom on iOS/Android mobile browsers */
+    .studio-input,
+    .studio-select,
+    .search-input,
+    .sort-select,
+    .buyer-input {
+      font-size: 16px;
+    }
+
+    .studio-input,
+    .studio-select {
+      width: 100%;
+      min-height: 44px;
+      background: rgba(0, 0, 0, 0.32);
+      border: 1px solid rgba(224, 179, 56, 0.55);
+      color: #fff;
+      padding: 10px 12px;
+      border-radius: 8px;
+      outline: none;
+    }
+
+    .studio-select option {
+      background: #2f0610;
+      color: #fff;
+    }
+
+    .file-drop-label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      background: rgba(201, 24, 91, 0.24);
+      border: 1.5px dashed var(--gold-light);
+      color: var(--gold-light);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      touch-action: manipulation;
+    }
+
+    .toolbar-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .search-input,
+    .sort-select {
+      min-height: 44px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(224, 179, 56, 0.55);
+      color: #fff;
+      padding: 9px 15px;
+      border-radius: 22px;
+      outline: none;
+    }
+
+    .search-input {
+      min-width: 220px;
+      flex: 1 1 220px;
+      max-width: 340px;
+    }
+
+    .sort-select option {
+      background: #2f0610;
+      color: #fff;
+    }
+
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .filter-btn {
+      min-height: 40px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(224, 179, 56, 0.45);
+      color: var(--text-light);
+      padding: 8px 15px;
+      border-radius: 22px;
+      cursor: pointer;
+      font-size: 0.82rem;
+      transition: background-color 0.2s, color 0.2s;
+      touch-action: manipulation;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: #22040a;
+      font-weight: 700;
+    }
+
+    .poshak-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    .poshak-card {
+      background: linear-gradient(170deg, #370715, #25040c);
+      border: 1px solid rgba(224, 179, 56, 0.4);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      content-visibility: auto;
+      contain-intrinsic-size: 380px;
+    }
+
+    .poshak-img-wrap {
+      position: relative;
+      height: 310px;
+      overflow: hidden;
+      background: #180207;
+    }
+
+    .poshak-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    @media (hover: hover) {
+      .poshak-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 26px rgba(0, 0, 0, 0.6);
+        border-color: var(--gold-light);
+      }
+      .poshak-card:hover .poshak-img-wrap img {
+        transform: scale(1.04);
+      }
+    }
+
+    .poshak-tag {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(34, 4, 10, 0.92);
+      border: 1px solid var(--gold-light);
+      color: var(--gold-light);
+      font-size: 0.66rem;
+      padding: 4px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.6px;
+      z-index: 2;
+    }
+
+    .owner-new-tag {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      background: rgba(12, 124, 123, 0.94);
+      border: 1px solid var(--gold-light);
+      color: #fff;
+      font-size: 0.64rem;
+      padding: 3px 7px;
+      border-radius: 4px;
+      z-index: 2;
+    }
+
+    .delete-card-btn {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      background: rgba(185, 28, 28, 0.94);
+      border: 1px solid #fecaca;
+      color: #fff;
+      font-size: 0.68rem;
+      min-height: 32px;
+      padding: 4px 9px;
+      border-radius: 6px;
+      cursor: pointer;
+      z-index: 2;
+    }
+
+    .save-badge-btn {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      min-height: 34px;
+      background: rgba(34, 4, 10, 0.92);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      font-size: 0.72rem;
+      padding: 6px 10px;
+      border-radius: 14px;
+      cursor: pointer;
+      z-index: 2;
+      touch-action: manipulation;
+    }
+
+    .save-badge-btn.saved {
+      background: var(--rani-pink);
+      border-color: var(--gold-light);
+      color: #fff;
+    }
+
+    .poshak-info {
+      padding: 12px;
+    }
+
+    .poshak-info h4 {
+      font-family: 'Cinzel', serif;
+      font-size: 0.9rem;
+      color: var(--gold-light);
+      margin-bottom: 4px;
+    }
+
+    .poshak-info p {
+      font-size: 0.76rem;
+      color: #f2d8a8;
+    }
+
+    .heritage-section {
+      padding: 60px 5%;
+      background: linear-gradient(180deg, #27040d 0%, #180207 100%);
+      border-top: 1px solid rgba(224, 179, 56, 0.35);
+      text-align: center;
+    }
+
+    .heritage-section h3 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold-light);
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+    }
+
+    .heritage-section p {
+      max-width: 780px;
+      margin: 0 auto 22px;
+      line-height: 1.75;
+      color: #f5e2c4;
+      font-size: 0.9rem;
+    }
+
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      max-width: 920px;
+      margin: 0 auto 22px;
+    }
+
+    .hub-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(224, 179, 56, 0.35);
+      border-radius: 10px;
+      padding: 15px;
+    }
+
+    .hub-card strong {
+      display: block;
+      font-family: 'Cinzel', serif;
+      color: var(--gold-light);
+      margin-bottom: 5px;
+      font-size: 0.92rem;
+    }
+
+    .hub-card span {
+      font-size: 0.8rem;
+      color: #ecd3a4;
+    }
+
+    .share-strip-box {
+      max-width: 680px;
+      margin: 0 auto;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(224, 179, 56, 0.45);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .buyer-input {
+      min-height: 44px;
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid rgba(224, 179, 56, 0.5);
+      color: #fff;
+      padding: 9px 13px;
+      border-radius: 8px;
+      min-width: 170px;
+      flex: 1 1 170px;
+      outline: none;
+    }
+
+    footer {
+      background: #110104;
+      padding: 20px 5%;
+      text-align: center;
+      border-top: 1px solid rgba(224, 179, 56, 0.3);
+      font-size: 0.8rem;
+      color: #d6bc8c;
+    }
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(12, 2, 4, 0.95);
+      z-index: 2100;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      touch-action: pan-y;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-content {
+      max-width: 720px;
+      width: 100%;
+      max-height: 92dvh;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      background: linear-gradient(160deg, #380715, #22040b);
+      border: 2px solid var(--gold-light);
+      border-radius: 12px;
+      padding: 14px;
+      text-align: center;
+      position: relative;
+    }
+
+    .lightbox-content img {
+      max-height: 55dvh;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+
+    .lightbox-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: var(--gold-light);
+      color: #22040a;
+      border: none;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .toast-note {
+      position: fixed;
+      bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+      left: 50%;
+      transform: translateX(-50%);
+      background: #22040a;
+      color: var(--gold-light);
+      border: 1px solid var(--gold-light);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      z-index: 2500;
+      display: none;
+      white-space: nowrap;
+      max-width: 92vw;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-img-frame img {
+        animation: none !important;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding-top: 88px;
+        gap: 22px;
+        min-height: auto;
+      }
+      .hero h2 {
+        font-size: 1.85rem;
+      }
+      .hero-subtitle {
+        font-size: 1.25rem;
+      }
+      .hero-img-frame {
+        height: 390px;
+      }
+      .hero-actions .btn-primary,
+      .hero-actions .btn-secondary {
+        flex: 1 1 46%;
+      }
+      nav.desktop-nav {
+        display: none;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .brand-logo {
+        width: 38px;
+        height: 38px;
+        font-size: 9.5px;
+      }
+      .brand-text h1 {
+        font-size: 0.84rem;
+      }
+      .brand-text span {
+        font-size: 0.56rem;
+      }
+      .saved-pill-btn {
+        padding: 6px 9px;
+        font-size: 0.7rem;
+      }
+      .menu-toggle-btn {
+        padding: 7px 10px;
+        font-size: 0.74rem;
+      }
+      .hero-img-frame {
+        height: 340px;
+      }
+      .hero-img-frame img {
+        animation: none;
+      }
+      .poshak-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+      .poshak-img-wrap {
+        height: 215px;
+      }
+      .poshak-info {
+        padding: 9px;
+      }
+      .poshak-info h4 {
+        font-size: 0.8rem;
+      }
+      .poshak-info p {
+        font-size: 0.69rem;
+      }
+      .lightbox-actions .btn-primary,
+      .lightbox-actions .btn-secondary {
+        flex: 1 1 45%;
+        font-size: 0.78rem;
+        padding: 9px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="rangila-band"></div>
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-logo">AAYRA</div>
+        <div class="brand-text">
+          <h1>AAYRA Designer Pvt Ltd</h1>
+          <span>FABRICS | FASHION | TRADITION | YOU</span>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <nav class="desktop-nav">
+          <a href="#home">HOME</a>
+          <a href="#gallery" id="navPoshakCount">POSHAKS (10+)</a>
+          <a href="#heritage">TEXTILE HUB</a>
+          <a href="#contact">CONTACT</a>
+        </nav>
+        <button class="saved-pill-btn" id="savedCountBtn" onclick="openMenu()">♥ (0)</button>
+        <button class="menu-toggle-btn" onclick="openMenu()">☰ MENU</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" onclick="closeMenu()"></div>
+  <aside class="side-menu" id="sideMenu" aria-label="Main Menu">
+    <div>
+      <div class="side-menu-header">
+        <h3>AAYRA Designer Pvt Ltd</h3>
+        <button class="close-menu-btn" onclick="closeMenu()">✕</button>
+      </div>
+
+      <div class="owner-badge-box" id="menuOwnerStatusBox">
+        🔐 Owner Status: Checking Single-Owner Lock...
+      </div>
+
+      <div class="menu-group-label">Navigation</div>
+      <div class="side-links">
+        <a href="#home" onclick="closeMenu()"><span>🏠 Home &amp; 5 Best Showcase</span><span>→</span></a>
+        <a href="#gallery" onclick="closeMenu()"><span>👑 Unlimited Poshak Catalogue</span><span>→</span></a>
+        <button class="side-action-item" onclick="scrollToOwnerStudio()"><span>🔐 Owner Photo Upload Studio</span><span>+</span></button>
+        <a href="#heritage" onclick="closeMenu()"><span>🧵 Surat &amp; Rajasthan Hub</span><span>→</span></a>
+      </div>
+
+      <div class="menu-group-label">Quick Category Filter</div>
+      <div class="side-links">
+        <button class="side-action-item" onclick="quickFilterFromMenu('all')"><span>All Poshak Designs</span><span id="menuAllCount">10</span></button>
+        <button class="side-action-item" onclick="quickFilterFromMenu('bridal')"><span>Bridal Poshaks</span><span>💍</span></button>
+        <button class="side-action-item" onclick="quickFilterFromMenu('gota')"><span>Gota-Patti &amp; Zari</span><span>✨</span></button>
+        <button class="side-action-item" onclick="quickFilterFromMenu('bandhej')"><span>Bandhej &amp; Heritage</span><span>🎨</span></button>
+      </div>
+
+      <div class="menu-group-label">Selected Designs (<span id="drawerSavedCount">0</span>)</div>
+      <div id="drawerSavedList" style="font-size:0.8rem; color:#f5e2c4; max-height:105px; overflow-y:auto; padding:8px; border:1px dashed rgba(224,179,56,0.35); border-radius:8px;">
+        No design selected yet. Tap "Select" on any card.
+      </div>
+    </div>
+
+    <div class="side-menu-footer">
+      <button class="btn-secondary" style="width:100%;" onclick="shareWebsiteLink()">
+        🔗 Share Website / Copy Info
+      </button>
+      <a id="menuBulkWhatsappBtn" href="https://wa.me/" target="_blank" rel="noopener" class="btn-primary" style="text-align:center;">
+        💬 Send Selection on WhatsApp
+      </a>
+      <button class="btn-secondary" style="width:100%;" onclick="speakHindiWelcome()">
+        🔊 Replay Welcome Voice
+      </button>
+    </div>
+  </aside>
+
+  <section class="hero" id="home">
+    <div>
+      <span class="hero-badge"><span class="live-dot"></span> श्री श्याम • AAYRA Designer Pvt Ltd</span>
+      <h2>ROYAL <span>RAJPUTI POSHAK</span> &amp; TEXTILE HOUSE</h2>
+      <div class="hero-subtitle" id="heroSlideTitle">Royal Rajputi Poshak M1</div>
+      <p>
+        Fabrics, Fashion, Tradition, and You — crafted at our textile hub in Surat and delivered across Rajasthan—Jodhpur, Jaipur, Udaipur, and Merta City.
+        Specializing in royal Rajputi poshak, pure odhani, gota-patti, bandhej, and bridal ensembles.
+      </p>
+
+      <div class="textile-highlights">
+        <span class="highlight-chip">✨ Pure Odhani &amp; Zari</span>
+        <span class="highlight-chip">🧵 Surat Mill &amp; Craft Hub</span>
+        <span class="highlight-chip">👑 Rajasthan Pan-State Supply</span>
+        <span class="highlight-chip">📦 Bulk &amp; Boutique Ready</span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#gallery" class="btn-primary" id="heroExploreBtn">EXPLORE POSHAK CATALOGUE</a>
+        <button class="btn-secondary" onclick="openCurrentHeroLightbox()">🔍 Full View &amp; Inquiry</button>
+        <button class="btn-secondary" onclick="shareWebsiteLink()">🔗 Share</button>
+        <button class="btn-secondary" onclick="speakHindiWelcome()">🔊 Welcome Voice</button>
+      </div>
+    </div>
+
+    <div class="hero-showcase">
+      <div class="hero-img-frame" id="heroSwipeArea">
+        <span class="live-pill" id="slideStatusPill">LIVE • 5 HOME PHOTOS</span>
+        <img id="heroImage" src="" alt="AAYRA Designer Pvt Ltd Royal Poshak" fetchpriority="high" decoding="async" onclick="openCurrentHeroLightbox()" style="cursor:pointer;" />
+      </div>
+      <div class="hero-caption">
+        <div>
+          <h4 id="heroPoshakName">FEATURED 01 / 05</h4>
+          <span id="heroPoshakSub">AAYRA Designer Pvt Ltd • Surat to Rajasthan</span>
+        </div>
+        <div class="slider-controls">
+          <button onclick="prevSlide()" title="Previous">&#10094;</button>
+          <button onclick="toggleAutoPlay()" id="playPauseBtn" title="Play / Pause">⏸</button>
+          <button onclick="nextSlide()" title="Next">&#10095;</button>
+        </div>
+      </div>
+      <div class="live-strip" id="liveStrip"></div>
+    </div>
+  </section>
+
+  <section class="gallery-section" id="gallery">
+    <div class="section-header">
+      <p>AAYRA Designer Pvt Ltd • FABRICS | FASHION | TRADITION | YOU</p>
+      <h3 id="galleryHeading">RAJPUTI POSHAK COLLECTION (10)</h3>
+    </div>
+
+    <div class="owner-studio" id="ownerStudioBox">
+      <div class="owner-studio-top">
+        <h4>🔐 SINGLE-OWNER GALLERY UPLOAD STUDIO (CLOUD SYNC)</h4>
+        <span class="owner-lock-status" id="ownerStudioStatus">Locked • Only 1 Verified Owner Can Upload</span>
+      </div>
+
+      <div id="ownerClaimView" style="display:none;">
+        <p style="font-size:0.82rem; color:#f5e2c4; margin-bottom:10px;">
+          इस वेबसाइट का <strong>एक ही मालिक (Single Owner)</strong> चुनें। एक बार मालिक का नाम और गुप्त PIN सेट होने के बाद यह वेबसाइट उस मालिक के नाम पर लॉक हो जाएगी और कोई दूसरा व्यक्ति फ़ोटो नहीं डाल सकेगा।
+        </p>
+        <div class="studio-grid">
+          <input type="text" id="claimOwnerName" class="studio-input" placeholder="Owner Full Name (मालिक का नाम)" autocomplete="name" />
+          <input type="password" id="claimOwnerPin" class="studio-input" inputmode="numeric" maxlength="8" placeholder="Set Secret Owner PIN (4–8 digits)" />
+          <button type="button" class="btn-primary" onclick="claimSingleOwnership()">🔒 Lock As Single Owner</button>
+        </div>
+      </div>
+
+      <div id="ownerLoginView" style="display:none;">
+        <p style="font-size:0.82rem; color:#f5e2c4; margin-bottom:10px;" id="ownerLockedMessage">
+          Verified Owner Locked. Enter Owner PIN to upload unlimited Poshak photos from your gallery.
+        </p>
+        <div class="studio-grid">
+          <input type="password" id="unlockOwnerPin" class="studio-input" inputmode="numeric" placeholder="Enter Owner Secret PIN" />
+          <button type="button" class="btn-primary" onclick="unlockOwnerStudio()">🔓 Unlock Owner Upload</button>
+          <button type="button" class="btn-secondary" onclick="showKeyRestore()">🔑 Restore Owner Key</button>
+        </div>
+        <div id="restoreKeyRow" style="display:none; margin-top:10px;" class="studio-grid">
+          <input type="text" id="restoreOwnerKeyInput" class="studio-input" placeholder="Paste Owner Master Key here..." />
+          <button type="button" class="btn-primary" onclick="restoreOwnerFromMasterKey()">Verify Master Key</button>
+        </div>
+      </div>
+
+      <div id="ownerUploadView" style="display:none;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+          <span style="font-size:0.82rem; color:#4ade80;" id="unlockedOwnerGreeting">✅ Owner Unlocked</span>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="btn-secondary" style="padding:6px 12px; font-size:0.75rem;" onclick="copyOwnerMasterKey()">🔑 Copy Owner Master Key</button>
+            <button type="button" class="btn-secondary" style="padding:6px 12px; font-size:0.75rem;" onclick="lockOwnerStudio()">🔒 Lock Studio</button>
+          </div>
+        </div>
+
+        <div class="studio-grid">
+          <label class="file-drop-label" for="galleryPhotoInput">
+            📷 Choose Photos From Gallery (Unlimited)
+          </label>
+          <input type="file" id="galleryPhotoInput" accept="image/*" multiple style="display:none;" onchange="handleGallerySelection()" />
+
+          <input type="text" id="newPoshakTitle" class="studio-input" placeholder="Poshak Name (Optional, e.g. Royal Bridal)" />
+          <select id="newPoshakCategory" class="studio-select">
+            <option value="bridal">Category: Bridal Poshak</option>
+            <option value="gota">Category: Gota-Patti &amp; Zari</option>
+            <option value="bandhej">Category: Bandhej &amp; Heritage</option>
+          </select>
+          <button type="button" class="btn-primary" id="uploadPhotosBtn" onclick="uploadSelectedPhotosToCards()">⬆ Publish Online to All Visitors</button>
+        </div>
+        <div id="selectedFilesPreview" style="font-size:0.78rem; color:#fbe08b; margin-top:8px;"></div>
+      </div>
+    </div>
+
+    <div class="toolbar-row">
+      <input
+        type="text"
+        id="poshakSearch"
+        class="search-input"
+        placeholder="Search Poshak name or number..."
+        oninput="debouncedApplyFilters()"
+      />
+      <select id="poshakSort" class="sort-select" onchange="applyFilters()">
+        <option value="default">Sort: Latest &amp; Default Order</option>
+        <option value="title-asc">Sort: Name (A–Z)</option>
+        <option value="category">Sort: Category</option>
+      </select>
+      <div class="filter-bar" style="margin-bottom:0;">
+        <button class="filter-btn active" data-cat="all" id="filterAllBtn" onclick="setCategory('all', this)">All Poshaks (10)</button>
+        <button class="filter-btn" data-cat="bridal" onclick="setCategory('bridal', this)">Bridal Poshaks</button>
+        <button class="filter-btn" data-cat="gota" onclick="setCategory('gota', this)">Gota-Patti &amp; Zari</button>
+        <button class="filter-btn" data-cat="bandhej" onclick="setCategory('bandhej', this)">Bandhej &amp; Heritage</button>
+      </div>
+    </div>
+
+    <div class="poshak-grid" id="poshakGrid"></div>
+  </section>
+
+  <section class="heritage-section" id="heritage">
+    <h3>AAYRA Designer Pvt Ltd</h3>
+    <p>
+      Fabrics, Fashion, Tradition, and You — rooted in Surat's textile excellence and celebrated across Rajasthan's royal heritage,
+      AAYRA Designer Pvt Ltd creates signature women's ethnic wear and Rajputi poshak ensembles crafted with rich fabrics, fine borders, and timeless elegance.
+    </p>
+    <div class="hub-grid" id="contact">
+      <div class="hub-card">
+        <strong>Manufacturing Hub</strong>
+        <span>Surat Textile Hub, Gujarat</span>
+      </div>
+      <div class="hub-card">
+        <strong>Rajasthan Distribution</strong>
+        <span>Jaipur • Jodhpur • Udaipur • Merta</span>
+      </div>
+      <div class="hub-card">
+        <strong>Verified Store Owner</strong>
+        <span id="footerOwnerDisplay">Single-Owner Protected Store</span>
+      </div>
+    </div>
+
+    <div class="share-strip-box">
+      <input type="text" id="buyerCityInput" class="buyer-input" placeholder="Your City / Name (e.g. Jaipur, Jodhpur)" oninput="updateSavedUI()" />
+      <button class="btn-secondary" onclick="shareWebsiteLink()">🔗 Share Catalogue</button>
+      <a id="footerWhatsappBtn" href="https://wa.me/" target="_blank" rel="noopener" class="btn-primary">💬 WhatsApp Enquiry</a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 AAYRA Designer Pvt Ltd. FABRICS | FASHION | TRADITION | YOU. All Rights Reserved.
+  </footer>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <div class="lightbox-content" id="lightboxSwipeArea">
+      <button class="lightbox-close" onclick="forceCloseLightbox()">✕</button>
+      <img id="lightboxImg" src="" alt="Poshak Preview" decoding="async" />
+      <h4 id="lightboxTitle" style="color:#fbe08b; margin-top:12px; font-family:'Cinzel',serif;"></h4>
+      <p id="lightboxSub" style="color:#f2d8a8; font-size:0.84rem; margin-top:4px;"></p>
+      <div class="lightbox-actions">
+        <button class="btn-secondary" onclick="stepLightbox(-1)">&#10094; Prev</button>
+        <button class="btn-secondary" onclick="stepLightbox(1)">Next &#10095;</button>
+        <button class="btn-secondary" id="lightboxSelectBtn" onclick="toggleSelectFromLightbox()">♥ Select Design</button>
+        <button class="btn-secondary" onclick="copyPoshakInfo()">📋 Copy Info</button>
+        <a id="whatsappInquiryBtn" href="#" target="_blank" rel="noopener" class="btn-primary">💬 WhatsApp Inquiry</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-note" id="toastNote"></div>
+
+  <!-- Firebase App, Analytics, Firestore & Storage (Public Cloud Catalogue) -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-analytics.js";
+    import {
+      getFirestore,
+      collection,
+      doc,
+      setDoc,
+      deleteDoc,
+      getDocs,
+      onSnapshot,
+      query,
+      orderBy
+    } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+    import {
+      getStorage,
+      ref,
+      uploadBytes,
+      getDownloadURL,
+      deleteObject
+    } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-storage.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyDEWlZAPPp4G13mo5Dmc3iQbdTiFoS_-hA",
+      authDomain: "aayra-poshak-store.firebaseapp.com",
+      projectId: "aayra-poshak-store",
+      storageBucket: "aayra-poshak-store.firebasestorage.app",
+      messagingSenderId: "510976243201",
+      appId: "1:510976243201:web:74aaf74ac30baa40473200",
+      measurementId: "G-WK474H71C2"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    try {
+      getAnalytics(app);
+    } catch (e) {}
+
+    const db = getFirestore(app);
+    const storage = getStorage(app);
+    const POSHAKS_COLLECTION = "poshaks";
+
+    window.firebaseCloud = {
+      async fetchAllPoshaks() {
+        const q = query(collection(db, POSHAKS_COLLECTION), orderBy("createdAt", "desc"));
+        const snap = await getDocs(q);
+        return snap.docs.map(d => ({ uid: d.id, createdAt: 0, ...d.data() }));
+      },
+
+      subscribePoshaks(onUpdate) {
+        const q = query(collection(db, POSHAKS_COLLECTION), orderBy("createdAt", "desc"));
+        return onSnapshot(q, snap => {
+          const items = snap.docs.map(d => ({ uid: d.id, createdAt: 0, ...d.data() }));
+          onUpdate(items);
+        }, err => {
+          console.error("Firestore listener error:", err);
+        });
+      },
+
+      async uploadPoshakPhoto({ uid, file, title, cat, ownerName, createdAt }) {
+        const safeName = (file.name || "poshak.jpg").replace(/[^a-zA-Z0-9._-]/g, "_");
+        const storagePath = `poshaks/${uid}_${safeName}`;
+        const storageRef = ref(storage, storagePath);
+
+        await uploadBytes(storageRef, file, {
+          contentType: file.type || "image/jpeg"
+        });
+        const downloadUrl = await getDownloadURL(storageRef);
+
+        const record = {
+          uid,
+          cat,
+          title,
+          sub: `Added by Owner ${ownerName || "AAYRA"} • Live Online`,
+          src: downloadUrl,
+          storagePath,
+          isOwnerUpload: true,
+          createdAt
+        };
+
+        try {
+          await setDoc(doc(db, POSHAKS_COLLECTION, uid), record);
+        } catch (dbErr) {
+          try { await deleteObject(storageRef); } catch (_) {}
+          throw dbErr;
+        }
+        return record;
+      },
+
+      async deletePoshakPhoto(item) {
+        if (item.storagePath) {
+          try {
+            await deleteObject(ref(storage, item.storagePath));
+          } catch (e) {
+            console.warn("Storage file delete skipped/failed:", e);
+          }
+        }
+        await deleteDoc(doc(db, POSHAKS_COLLECTION, item.uid));
+      }
+    };
+
+    window.dispatchEvent(new Event("aayra-firebase-ready"));
+  </script>
+
+  <script>
+    const HOME_5_IMAGES = [
+      { id: 1, title: "Royal Rajputi Poshak M1", sub: "AAYRA Signature Royal Look • Surat Craft", src: "m1.jpg.png" },
+      { id: 2, title: "Maharani Heritage Poshak M2", sub: "Royal Rajputi Collection", src: "m2.jpg.png" },
+      { id: 3, title: "Bridal Ensemble Poshak M3", sub: "Pure Odhani & Royal Border", src: "m3.jpg.png" },
+      { id: 4, title: "Gota-Patti Darbari Poshak M4", sub: "Traditional Rajasthani Handwork", src: "m4.jpg.png" },
+      { id: 5, title: "Festive Royal Poshak M5", sub: "Signature Festive & Bridal Edition", src: "m5.jpg.png" }
+    ];
+
+    const BASE_POSHAK_10 = [
+      { id: 1, cat: "gota", title: "Poshak 01 (M6)", sub: "Handcrafted Zari & Border", src: "m6.jpg.png" },
+      { id: 2, cat: "bridal", title: "Poshak 02 (M7)", sub: "Pure Georgette & Odhani", src: "m7.jpg.png" },
+      { id: 3, cat: "bandhej", title: "Poshak 03 (M8)", sub: "Rich Embroidery & Craft", src: "m8.jpg.png" },
+      { id: 4, cat: "bandhej", title: "Poshak 04 (M9)", sub: "Ceremonial Royal Edition", src: "m9.jpg.png" },
+      { id: 5, cat: "bridal", title: "Poshak 05 (M10)", sub: "Bridal & Festive Wear", src: "m10.jpg.png" },
+      { id: 6, cat: "bandhej", title: "Poshak 06 (M11)", sub: "Authentic Tie-Dye Craft", src: "m11.jpg.png" },
+      { id: 7, cat: "bridal", title: "Poshak 07 (M12)", sub: "Classic Crimson Ensemble", src: "m12.jpg.png" },
+      { id: 8, cat: "gota", title: "Poshak 08 (M13)", sub: "Delicate Gold Kiran Border", src: "m13.jpg.png" },
+      { id: 9, cat: "bandhej", title: "Poshak 09 (M14)", sub: "Vibrant Ceremonial Look", src: "m14.jpg.png" },
+      { id: 10, cat: "bridal", title: "Poshak 10 (M15)", sub: "AAYRA Designer Pvt Ltd Edition", src: "m15.jpg.png" }
+    ];
+
+    let customUploadedPoshaks = [];
+    let isOwnerUnlocked = false;
+    let isUploadingToCloud = false;
+    const OWNER_STORAGE_KEY = "aayra_single_owner_lock_v1";
+
+    function showToast(msg) {
+      const el = document.getElementById("toastNote");
+      el.textContent = msg;
+      el.style.display = "block";
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => {
+        el.style.display = "none";
+      }, 2600);
+    }
+
+    function getFallbackSVG(label) {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+        <rect width="400" height="500" fill="#2f0610"/>
+        <rect x="16" y="16" width="368" height="468" fill="none" stroke="#e0b338" stroke-width="2"/>
+        <text x="200" y="230" fill="#fbe08b" font-family="serif" font-size="22" text-anchor="middle">AAYRA DESIGNER</text>
+        <text x="200" y="265" fill="#f5e2c4" font-family="sans-serif" font-size="13" text-anchor="middle">${label}</text>
+      </svg>`;
+      return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
+    }
+
+    function encodeUTF8Base64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = "";
+      bytes.forEach(b => { bin += String.fromCharCode(b); });
+      return btoa(bin);
+    }
+
+    function decodeUTF8Base64(b64) {
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+
+    function getOwnerRecord() {
+      try {
+        const raw = localStorage.getItem(OWNER_STORAGE_KEY);
+        return raw ? JSON.parse(raw) : null;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function makeMasterKey(name, pin) {
+      const payload = JSON.stringify({ n: name, p: pin, brand: "AAYRA" });
+      return "AAYRA-OWNER-" + encodeUTF8Base64(payload);
+    }
+
+    function parseMasterKey(keyStr) {
+      try {
+        if (!keyStr.startsWith("AAYRA-OWNER-")) return null;
+        const encoded = keyStr.replace("AAYRA-OWNER-", "").trim();
+        const json = decodeUTF8Base64(encoded);
+        const obj = JSON.parse(json);
+        if (obj && obj.n && obj.p && obj.brand === "AAYRA") return obj;
+        return null;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function refreshOwnerStudioUI() {
+      const owner = getOwnerRecord();
+      const claimView = document.getElementById("ownerClaimView");
+      const loginView = document.getElementById("ownerLoginView");
+      const uploadView = document.getElementById("ownerUploadView");
+      const studioStatus = document.getElementById("ownerStudioStatus");
+      const menuOwnerBox = document.getElementById("menuOwnerStatusBox");
+      const footerOwnerDisplay = document.getElementById("footerOwnerDisplay");
+
+      if (!owner) {
+        claimView.style.display = "block";
+        loginView.style.display = "none";
+        uploadView.style.display = "none";
+        studioStatus.textContent = "Unclaimed • Set 1 Single Owner";
+        menuOwnerBox.textContent = "🔓 Owner Not Locked Yet — Set Single Owner in Studio";
+        footerOwnerDisplay.textContent = "Single-Owner Protected Store";
+        return;
+      }
+
+      footerOwnerDisplay.textContent = `Verified Owner: ${owner.name}`;
+
+      if (isOwnerUnlocked) {
+        claimView.style.display = "none";
+        loginView.style.display = "none";
+        uploadView.style.display = "block";
+        studioStatus.textContent = `Unlocked • Owner: ${owner.name}`;
+        document.getElementById("unlockedOwnerGreeting").textContent = `✅ Verified Owner: ${owner.name} (Live Cloud Upload Active)`;
+        menuOwnerBox.textContent = `✅ Owner Active: ${owner.name}`;
+      } else {
+        claimView.style.display = "none";
+        loginView.style.display = "block";
+        uploadView.style.display = "none";
+        studioStatus.textContent = `Locked • Owner: ${owner.name}`;
+        document.getElementById("ownerLockedMessage").textContent = `🔒 Locked to Single Owner: ${owner.name}. Only ${owner.name} can unlock with PIN to upload photos.`;
+        menuOwnerBox.textContent = `🔐 Verified Owner: ${owner.name}`;
+      }
+    }
+
+    function claimSingleOwnership() {
+      if (getOwnerRecord()) {
+        showToast("Owner is already locked");
+        refreshOwnerStudioUI();
+        return;
+      }
+      const name = (document.getElementById("claimOwnerName").value || "").trim();
+      const pin = (document.getElementById("claimOwnerPin").value || "").trim();
+
+      if (name.length < 2) {
+        showToast("Please enter Owner Name");
+        return;
+      }
+      if (pin.length < 4) {
+        showToast("Please set a 4 to 8 digit PIN");
+        return;
+      }
+
+      const masterKey = makeMasterKey(name, pin);
+      localStorage.setItem(OWNER_STORAGE_KEY, JSON.stringify({
+        name,
+        pin,
+        masterKey,
+        lockedAt: new Date().toISOString()
+      }));
+
+      isOwnerUnlocked = true;
+      refreshOwnerStudioUI();
+      applyFilters();
+      showToast(`Locked to Single Owner: ${name}`);
+    }
+
+    function unlockOwnerStudio() {
+      const owner = getOwnerRecord();
+      if (!owner) return;
+      const enteredPin = (document.getElementById("unlockOwnerPin").value || "").trim();
+      if (enteredPin === owner.pin) {
+        isOwnerUnlocked = true;
+        document.getElementById("unlockOwnerPin").value = "";
+        refreshOwnerStudioUI();
+        applyFilters();
+        showToast(`Welcome Owner ${owner.name}`);
+      } else {
+        showToast("Wrong Owner PIN — Access Denied");
+      }
+    }
+
+    function lockOwnerStudio() {
+      isOwnerUnlocked = false;
+      refreshOwnerStudioUI();
+      applyFilters();
+      showToast("Owner Studio Locked");
+    }
+
+    function showKeyRestore() {
+      const row = document.getElementById("restoreKeyRow");
+      row.style.display = row.style.display === "none" ? "grid" : "none";
+    }
+
+    function restoreOwnerFromMasterKey() {
+      const keyStr = (document.getElementById("restoreOwnerKeyInput").value || "").trim();
+      const parsed = parseMasterKey(keyStr);
+      if (!parsed) {
+        showToast("Invalid Owner Master Key");
+        return;
+      }
+      localStorage.setItem(OWNER_STORAGE_KEY, JSON.stringify({
+        name: parsed.n,
+        pin: parsed.p,
+        masterKey: keyStr,
+        lockedAt: new Date().toISOString()
+      }));
+      isOwnerUnlocked = true;
+      refreshOwnerStudioUI();
+      applyFilters();
+      showToast(`Verified Single Owner: ${parsed.n}`);
+    }
+
+    function copyOwnerMasterKey() {
+      const owner = getOwnerRecord();
+      if (!owner) return;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(owner.masterKey)
+          .then(() => showToast("Owner Master Key copied — keep it safe"))
+          .catch(() => {});
+      }
+    }
+
+    function scrollToOwnerStudio() {
+      closeMenu();
+      document.getElementById("ownerStudioBox").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function compressImageToBlob(file) {
+      return new Promise(resolve => {
+        const objectUrl = URL.createObjectURL(file);
+        const img = new Image();
+        img.onload = () => {
+          URL.revokeObjectURL(objectUrl);
+          const maxDim = 1150;
+          let w = img.width;
+          let h = img.height;
+          if (w > maxDim || h > maxDim) {
+            if (w > h) {
+              h = Math.round((h * maxDim) / w);
+              w = maxDim;
+            } else {
+              w = Math.round((w * maxDim) / h);
+              h = maxDim;
+            }
+          }
+          const canvas = document.createElement("canvas");
+          canvas.width = w;
+          canvas.height = h;
+          const ctx = canvas.getContext("2d");
+          ctx.drawImage(img, 0, 0, w, h);
+          canvas.toBlob(blob => {
+            resolve(blob || file);
+          }, "image/jpeg", 0.82);
+        };
+        img.onerror = () => {
+          URL.revokeObjectURL(objectUrl);
+          resolve(file);
+        };
+        img.src = objectUrl;
+      });
+    }
+
+    function handleGallerySelection() {
+      const input = document.getElementById("galleryPhotoInput");
+      const preview = document.getElementById("selectedFilesPreview");
+      const count = input.files ? input.files.length : 0;
+      preview.textContent = count > 0
+        ? `Ready to publish online: ${count} photo(s) selected.`
+        : "";
+    }
+
+    async function uploadSelectedPhotosToCards() {
+      if (!isOwnerUnlocked) {
+        showToast("Only Verified Owner can upload photos");
+        return;
+      }
+      if (isUploadingToCloud) return;
+      if (!window.firebaseCloud) {
+        showToast("Firebase Cloud is still loading, please wait a second...");
+        return;
+      }
+
+      const input = document.getElementById("galleryPhotoInput");
+      const files = Array.from(input.files || []);
+      if (files.length === 0) {
+        showToast("Please select photos from your gallery first");
+        return;
+      }
+
+      const customTitle = (document.getElementById("newPoshakTitle").value || "").trim();
+      const cat = document.getElementById("newPoshakCategory").value;
+      const owner = getOwnerRecord();
+      const uploadBtn = document.getElementById("uploadPhotosBtn");
+
+      isUploadingToCloud = true;
+      uploadBtn.disabled = true;
+      uploadBtn.textContent = "⏳ Uploading to Cloud...";
+      showToast(`Uploading ${files.length} photo(s) online...`);
+
+      try {
+        for (let i = 0; i < files.length; i++) {
+          const compressedBlob = await compressImageToBlob(files[i]);
+          const uid = "own_" + Date.now() + "_" + i + "_" + Math.random().toString(36).slice(2, 6);
+          const labelTitle = customTitle
+            ? (files.length > 1 ? `${customTitle} (${i + 1})` : customTitle)
+            : `New Designer Poshak #${customUploadedPoshaks.length + i + 1}`;
+
+          await window.firebaseCloud.uploadPoshakPhoto({
+            uid,
+            file: compressedBlob,
+            title: labelTitle,
+            cat,
+            ownerName: owner ? owner.name : "AAYRA",
+            createdAt: Date.now() + i
+          });
+        }
+
+        input.value = "";
+        document.getElementById("newPoshakTitle").value = "";
+        document.getElementById("selectedFilesPreview").textContent = "";
+        showToast(`${files.length} photo(s) live for all visitors!`);
+      } catch (err) {
+        console.error("Cloud upload error:", err);
+        showToast("Upload failed — check Firebase Storage/Firestore rules");
+      } finally {
+        isUploadingToCloud = false;
+        uploadBtn.disabled = false;
+        uploadBtn.textContent = "⬆ Publish Online to All Visitors";
+      }
+    }
+
+    async function removeOwnerCard(event, uid) {
+      if (event) event.stopPropagation();
+      if (!isOwnerUnlocked) {
+        showToast("Unlock Owner Studio to delete");
+        return;
+      }
+      const item = customUploadedPoshaks.find(x => x.uid === uid);
+      if (!item || !window.firebaseCloud) return;
+
+      try {
+        await window.firebaseCloud.deletePoshakPhoto(item);
+        showToast("Photo removed from online catalogue");
+      } catch (err) {
+        console.error("Delete error:", err);
+        showToast("Could not delete photo");
+      }
+    }
+
+    let welcomePlayed = false;
+
+    function speakHindiWelcome() {
+      if (!("speechSynthesis" in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance("आयरा वस्त्र भंडार में आपका स्वागत है।");
+        utterance.lang = "hi-IN";
+        utterance.rate = 0.94;
+        utterance.pitch = 1.04;
+
+        const voices = window.speechSynthesis.getVoices();
+        const hindiVoice = voices.find(v => v.lang.includes("hi") || v.name.toLowerCase().includes("hindi"));
+        if (hindiVoice) {
+          utterance.voice = hindiVoice;
+        }
+
+        utterance.onend = () => {
+          welcomePlayed = true;
+        };
+
+        window.speechSynthesis.speak(utterance);
+      } catch (e) {}
+    }
+
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    }
+
+    ["pointerdown", "click", "touchstart"].forEach(evt => {
+      document.addEventListener(evt, () => {
+        if (!welcomePlayed) {
+          speakHindiWelcome();
+          welcomePlayed = true;
+        }
+      }, { once: true, passive: true });
+    });
+
+    const selectedDesigns = new Set();
+
+    function getBuyerSuffix() {
+      const val = (document.getElementById("buyerCityInput")?.value || "").trim();
+      return val ? `\nCustomer/City: ${val}` : "";
+    }
+
+    function updateSavedUI() {
+      const count = selectedDesigns.size;
+      document.getElementById("savedCountBtn").textContent = `♥ (${count})`;
+      document.getElementById("drawerSavedCount").textContent = count;
+
+      const listEl = document.getElementById("drawerSavedList");
+      if (count === 0) {
+        listEl.textContent = 'No design selected yet. Tap "Select" on any card.';
+      } else {
+        listEl.innerHTML = Array.from(selectedDesigns)
+          .map(name => `<div style="padding:3px 0; border-bottom:1px solid rgba(255,255,255,0.08);">• ${name}</div>`)
+          .join("");
+      }
+
+      const suffix = getBuyerSuffix();
+      const bulkMsg = encodeURIComponent(
+        count === 0
+          ? `Namaste AAYRA Designer Pvt Ltd, mujhe aapke Rajputi Poshak catalogue ki jaankari chahiye.${suffix}`
+          : `Namaste AAYRA Designer Pvt Ltd, maine ye designs select kiye hain:\n- ${Array.from(selectedDesigns).join("\n- ")}${suffix}`
+      );
+      document.getElementById("menuBulkWhatsappBtn").href = `https://wa.me/?text=${bulkMsg}`;
+      document.getElementById("footerWhatsappBtn").href = `https://wa.me/?text=${bulkMsg}`;
+    }
+
+    function toggleSelectDesign(event, label) {
+      if (event) event.stopPropagation();
+      if (selectedDesigns.has(label)) {
+        selectedDesigns.delete(label);
+        showToast("Removed from selection");
+      } else {
+        selectedDesigns.add(label);
+        showToast("Design selected");
+      }
+      updateSavedUI();
+      applyFilters();
+      syncLightboxSelectBtn();
+    }
+
+    function shareWebsiteLink() {
+      const shareText = `AAYRA Designer Pvt Ltd — Royal Rajputi Poshak & Textiles (FABRICS | FASHION | TRADITION | YOU)\nLink: ${window.location.href}`;
+      if (navigator.share) {
+        navigator.share({
+          title: "AAYRA Designer Pvt Ltd",
+          text: "Royal Rajputi Poshak & Textiles — AAYRA Designer Pvt Ltd",
+          url: window.location.href
+        }).catch(() => {});
+        return;
+      }
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(shareText).then(() => showToast("Catalogue link & details copied")).catch(() => {});
+      }
+    }
+
+    function openMenu() {
+      updateSavedUI();
+      refreshOwnerStudioUI();
+      document.getElementById("sideMenu").classList.add("open");
+      document.getElementById("drawerBackdrop").classList.add("open");
+    }
+
+    function closeMenu() {
+      document.getElementById("sideMenu").classList.remove("open");
+      document.getElementById("drawerBackdrop").classList.remove("open");
+    }
+
+    function quickFilterFromMenu(cat) {
+      const targetBtn = document.querySelector(`.filter-btn[data-cat="${cat}"]`);
+      if (targetBtn) {
+        setCategory(cat, targetBtn);
+      }
+      closeMenu();
+      document.getElementById("gallery").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function attachHorizontalSwipe(element, onSwipeLeft, onSwipeRight) {
+      let startX = 0;
+      let startY = 0;
+      element.addEventListener("touchstart", e => {
+        if (e.touches.length !== 1) return;
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+      }, { passive: true });
+
+      element.addEventListener("touchend", e => {
+        if (!startX || e.changedTouches.length !== 1) return;
+        const dx = e.changedTouches[0].clientX - startX;
+        const dy = e.changedTouches[0].clientY - startY;
+        startX = 0;
+        startY = 0;
+        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.3) {
+          if (dx < 0) onSwipeLeft();
+          else onSwipeRight();
+        }
+      }, { passive: true });
+    }
+
+    let currentSlide = 0;
+    let isAutoPlaying = true;
+    const heroImg = document.getElementById("heroImage");
+    const heroSlideTitle = document.getElementById("heroSlideTitle");
+    const heroPoshakName = document.getElementById("heroPoshakName");
+    const heroPoshakSub = document.getElementById("heroPoshakSub");
+    const liveStrip = document.getElementById("liveStrip");
+    const playPauseBtn = document.getElementById("playPauseBtn");
+    const slideStatusPill = document.getElementById("slideStatusPill");
+
+    function buildLiveStrip() {
+      liveStrip.innerHTML = "";
+      HOME_5_IMAGES.forEach((item, idx) => {
+        const thumb = document.createElement("div");
+        thumb.className = "live-thumb" + (idx === 0 ? " active" : "");
+        thumb.title = item.title;
+        thumb.onclick = () => {
+          currentSlide = idx;
+          updateHeroSlide(currentSlide);
+        };
+        thumb.innerHTML = `<img src="${item.src}" alt="${item.title}" decoding="async" onerror="this.onerror=null; this.src=getFallbackSVG('${item.src}');" />`;
+        liveStrip.appendChild(thumb);
+      });
+    }
+
+    function updateHeroSlide(index) {
+      const item = HOME_5_IMAGES[index];
+      heroImg.onerror = () => { heroImg.src = getFallbackSVG(item.src); };
+      heroImg.src = item.src;
+      heroSlideTitle.textContent = item.title;
+      heroPoshakName.textContent = `FEATURED ${String(item.id).padStart(2, "0")} / 05`;
+      heroPoshakSub.textContent = item.sub;
+
+      document.querySelectorAll(".live-thumb").forEach((el, i) => {
+        el.classList.toggle("active", i === index);
+      });
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % HOME_5_IMAGES.length;
+      updateHeroSlide(currentSlide);
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + HOME_5_IMAGES.length) % HOME_5_IMAGES.length;
+      updateHeroSlide(currentSlide);
+    }
+
+    function toggleAutoPlay() {
+      isAutoPlaying = !isAutoPlaying;
+      playPauseBtn.textContent = isAutoPlaying ? "⏸" : "▶";
+      slideStatusPill.textContent = isAutoPlaying ? "LIVE • 5 HOME PHOTOS" : "PAUSED • 5 HOME PHOTOS";
+      heroImg.style.animationPlayState = isAutoPlaying ? "running" : "paused";
+    }
+
+    attachHorizontalSwipe(document.getElementById("heroSwipeArea"), nextSlide, prevSlide);
+    buildLiveStrip();
+    updateHeroSlide(0);
+    setInterval(() => {
+      if (isAutoPlaying && !document.hidden) nextSlide();
+    }, 3600);
+
+    let activeCategory = "all";
+    let visiblePoshaksList = [];
+    const poshakGrid = document.getElementById("poshakGrid");
+
+    function getAllPoshaksCombined() {
+      return [...customUploadedPoshaks, ...BASE_POSHAK_10];
+    }
+
+    function setCategory(cat, btn) {
+      activeCategory = cat;
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      applyFilters();
+    }
+
+    let filterTimer = null;
+    function debouncedApplyFilters() {
+      clearTimeout(filterTimer);
+      filterTimer = setTimeout(applyFilters, 160);
+    }
+
+    function applyFilters() {
+      const allItems = getAllPoshaksCombined();
+      const totalCount = allItems.length;
+
+      document.getElementById("galleryHeading").textContent = `RAJPUTI POSHAK COLLECTION (${totalCount})`;
+      document.getElementById("filterAllBtn").textContent = `All Poshaks (${totalCount})`;
+      document.getElementById("navPoshakCount").textContent = `POSHAKS (${totalCount})`;
+      document.getElementById("menuAllCount").textContent = totalCount;
+
+      const queryText = (document.getElementById("poshakSearch").value || "").trim().toLowerCase();
+      const sortMode = document.getElementById("poshakSort").value;
+
+      let filtered = allItems.filter(item => {
+        const matchesCat = activeCategory === "all" || item.cat === activeCategory;
+        const matchesText =
+          !queryText ||
+          item.title.toLowerCase().includes(queryText) ||
+          item.sub.toLowerCase().includes(queryText) ||
+          (!item.isOwnerUpload && item.src.toLowerCase().includes(queryText));
+        return matchesCat && matchesText;
+      });
+
+      if (sortMode === "title-asc") {
+        filtered = [...filtered].sort((a, b) => a.title.localeCompare(b.title));
+      } else if (sortMode === "category") {
+        filtered = [...filtered].sort((a, b) => a.cat.localeCompare(b.cat));
+      }
+
+      visiblePoshaksList = filtered;
+      if (filtered.length === 0) {
+        poshakGrid.innerHTML = `<p style="grid-column:1/-1; text-align:center; color:#fbe08b;">No matching Poshak found.</p>`;
+        return;
+      }
+
+      const frag = document.createDocumentFragment();
+      filtered.forEach((item, index) => {
+        const displayNum = String(index + 1).padStart(2, "0");
+        const cardLabel = item.isOwnerUpload ? item.title : `${item.title} (${item.src})`;
+        const isSaved = selectedDesigns.has(cardLabel);
+        const card = document.createElement("div");
+        card.className = "poshak-card";
+        card.onclick = () => openLightbox(item);
+
+        const deleteBtnHTML = (item.isOwnerUpload && isOwnerUnlocked)
+          ? `<button type="button" class="delete-card-btn" onclick="removeOwnerCard(event, '${item.uid}')">🗑 Delete</button>`
+          : "";
+
+        const newBadgeHTML = item.isOwnerUpload
+          ? `<span class="owner-new-tag">LIVE • ONLINE</span>`
+          : "";
+
+        card.innerHTML = `
+          <div class="poshak-img-wrap">
+            <span class="poshak-tag">POSHAK ${displayNum}</span>
+            ${newBadgeHTML}
+            <button
+              type="button"
+              class="save-badge-btn ${isSaved ? "saved" : ""}"
+              onclick="toggleSelectDesign(event, '${cardLabel.replace(/'/g, "\\'")}')"
+            >
+              ${isSaved ? "♥ Selected" : "♡ Select"}
+            </button>
+            ${deleteBtnHTML}
+            <img src="${item.src}" alt="${item.title}" loading="lazy" decoding="async"
+                 onerror="this.onerror=null; this.src=getFallbackSVG('${item.title.replace(/'/g, "")}');" />
+          </div>
+          <div class="poshak-info">
+            <h4>${item.title}</h4>
+            <p>${item.sub}</p>
+          </div>
+        `;
+        frag.appendChild(card);
+      });
+
+      poshakGrid.innerHTML = "";
+      poshakGrid.appendChild(frag);
+    }
+
+    let activeLightboxItem = null;
+
+    function syncLightboxSelectBtn() {
+      if (!activeLightboxItem) return;
+      const label = activeLightboxItem.isOwnerUpload
+        ? activeLightboxItem.title
+        : `${activeLightboxItem.title} (${activeLightboxItem.src})`;
+      const btn = document.getElementById("lightboxSelectBtn");
+      btn.textContent = selectedDesigns.has(label) ? "♥ Selected" : "♡ Select Design";
+    }
+
+    function toggleSelectFromLightbox() {
+      if (!activeLightboxItem) return;
+      const label = activeLightboxItem.isOwnerUpload
+        ? activeLightboxItem.title
+        : `${activeLightboxItem.title} (${activeLightboxItem.src})`;
+      toggleSelectDesign(null, label);
+    }
+
+    function openLightbox(item) {
+      activeLightboxItem = item;
+      const lbImg = document.getElementById("lightboxImg");
+      lbImg.onerror = () => { lbImg.src = getFallbackSVG(item.title); };
+      lbImg.src = item.src;
+      document.getElementById("lightboxTitle").textContent = item.title;
+      document.getElementById("lightboxSub").textContent = item.isOwnerUpload
+        ? item.sub
+        : `${item.sub} (${item.src})`;
+
+      const suffix = getBuyerSuffix();
+      const refCode = item.isOwnerUpload ? item.title : `${item.title} [${item.src}]`;
+      const msg = encodeURIComponent(`Namaste AAYRA Designer Pvt Ltd, mujhe is design ki jaankari chahiye: ${refCode}${suffix}`);
+      document.getElementById("whatsappInquiryBtn").href = `https://wa.me/?text=${msg}`;
+
+      syncLightboxSelectBtn();
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function stepLightbox(delta) {
+      if (!activeLightboxItem) return;
+      const pool = visiblePoshaksList.length > 0 ? visiblePoshaksList : getAllPoshaksCombined();
+      if (pool.length === 0) return;
+      const idx = pool.findIndex(x => x.src === activeLightboxItem.src && x.title === activeLightboxItem.title);
+      const nextIdx = idx === -1 ? 0 : (idx + delta + pool.length) % pool.length;
+      openLightbox(pool[nextIdx]);
+    }
+
+    attachHorizontalSwipe(
+      document.getElementById("lightboxSwipeArea"),
+      () => stepLightbox(1),
+      () => stepLightbox(-1)
+    );
+
+    function openCurrentHeroLightbox() {
+      openLightbox(HOME_5_IMAGES[currentSlide]);
+    }
+
+    function copyPoshakInfo() {
+      if (!activeLightboxItem) return;
+      const text = activeLightboxItem.isOwnerUpload
+        ? `${activeLightboxItem.title} - ${activeLightboxItem.sub}`
+        : `${activeLightboxItem.title} - ${activeLightboxItem.sub} (${activeLightboxItem.src})`;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(text).then(() => showToast("Design info copied")).catch(() => {});
+      }
+    }
+
+    function forceCloseLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+
+    function closeLightbox(e) {
+      if (e.target.id === "lightbox") {
+        forceCloseLightbox();
+      }
+    }
+
+    window.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        closeMenu();
+        forceCloseLightbox();
+      }
+    });
+
+    function connectLiveCloudCatalogue() {
+      if (!window.firebaseCloud) return;
+      window.firebaseCloud.subscribePoshaks(cloudItems => {
+        customUploadedPoshaks = cloudItems;
+        applyFilters();
+      });
+    }
+
+    refreshOwnerStudioUI();
+    updateSavedUI();
+    applyFilters();
+
+    if (window.firebaseCloud) {
+      connectLiveCloudCatalogue();
+    } else {
+      window.addEventListener("aayra-firebase-ready", connectLiveCloudCatalogue, { once: true });
+    }
+  </script>
+</body>
+</html>
